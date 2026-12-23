@@ -1,0 +1,66 @@
+{
+  "keyChannel": 1,
+  "padChannel": 10,
+  "padLayouts": {
+    "tracks": {"bankA": 36, "bankB": 44},
+    "drums": {"bankA": 60, "bankB": 68, "ghostVelocity": 0.55}
+  },
+  "cc1MacroSlot": 9,
+  "syncInstrumentSlots": [1, 2, 5, 6, 7],
+  "returns": {"echo": "TRIBU Echo", "reverb": "TRIBU Reverb"},
+  "tracks": ["bass", "skank", "drums", "kick", "bubble", "horn", "synth", "snare"],
+  "programs": [
+    {
+      "name": "P1 MIX", "action": "volume", "pads": "tracks",
+      "cc": [16, 17, 18, 19, 20, 21, 22, 23],
+      "knobs": ["Track 1", "Track 2", "Track 3", "Track 4", "Track 5", "Track 6", "Track 7", "Track 8"],
+      "padColors": [[3, 5], [11, 13]]
+    },
+    {
+      "name": "P2 ECHO", "action": "echo", "pads": "tracks",
+      "cc": [24, 25, 26, 27, 28, 29, 30, 31],
+      "knobs": ["Echo 1", "Echo 2", "Echo 3", "Echo 4", "Echo 5", "Echo 6", "Echo 7", "Echo 8"],
+      "padColors": [[6, 8], [14, 16]]
+    },
+    {
+      "name": "P3 REVERB", "action": "reverb", "pads": "tracks",
+      "cc": [102, 103, 104, 105, 106, 107, 108, 109],
+      "knobs": ["Reverb 1", "Reverb 2", "Reverb 3", "Reverb 4", "Reverb 5", "Reverb 6", "Reverb 7", "Reverb 8"],
+      "padColors": [[9, 11], [17, 19]]
+    },
+    {
+      "name": "P4 SYNTH", "action": "macro", "pads": "tracks",
+      "cc": [110, 111, 112, 113, 114, 85, 86, 87],
+      "knobs": ["Macro 1", "Macro 2", "Macro 3", "Macro 4", "Macro 5", "Macro 6", "Macro 7", "Macro 8"],
+      "padColors": [[21, 23], [25, 27]]
+    },
+    {
+      "name": "P5 BASS", "action": "instrument_macro", "pads": "tracks",
+      "cc": [78, 79, 80, 81, 82, 83, 84, 88],
+      "knobs": ["Osc Mix", "Attack", "Decay", "Release", "Cutoff", "Resonance", "Env Amount", "Saturation"],
+      "parameters": [0, 1, 2, 4, 5, 6, 7, 9],
+      "padColors": [[26, 28], [29, 31]]
+    },
+    {
+      "name": "P6 DUB FX", "action": "rack_macro", "pads": "tracks",
+      "cc": [89, 90, 91, 92, 93, 94, 95, 96],
+      "knobs": ["Cutoff", "Resonance", "Drive", "Echo Feedback", "Echo Mix", "Echo Tone", "Reverb Decay", "Reverb Mix"],
+      "padColors": [[12, 14], [20, 22]]
+    },
+    {
+      "name": "P7 DRUMS", "action": "drum_volume", "pads": "drums",
+      "cc": [70, 71, 72, 73, 74, 75, 76, 77],
+      "knobs": ["Kick", "Rim", "Snare", "Clap", "Tom", "Shaker", "Closed", "Open"],
+      "padColors": [
+        [[2, 5], [5, 8], [8, 11], [11, 14], [14, 17], [17, 20], [20, 23], [23, 26]],
+        [[3, 6], [6, 9], [9, 12], [12, 15], [15, 18], [18, 21], [21, 24], [24, 27]]
+      ]
+    },
+    {
+      "name": "P8 LEARN", "action": "learn", "pads": "tracks", "mode": "absolute",
+      "cc": [54, 55, 56, 57, 58, 59, 60, 61],
+      "knobs": ["Learn 1", "Learn 2", "Learn 3", "Learn 4", "Learn 5", "Learn 6", "Learn 7", "Learn 8"],
+      "padColors": [[2, 13], [3, 23]]
+    }
+  ]
+}

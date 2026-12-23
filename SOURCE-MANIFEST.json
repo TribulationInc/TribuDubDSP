@@ -1,0 +1,15 @@
+{
+  "snapshot": "2026-12-23",
+  "version": "source-subset-20261223",
+  "reference": "local snapshot, no Git history supplied",
+  "files": {
+    ".gitignore": "82730f30dc5dbfecd0f8a8d577ed5d1f6d43ef98472cba3a0b9193d21b45dc58",
+    "Controllers/Akai/surface.json": "574de6d1383b4648c62482213354cae2fe936a3491a9627bf22dfabf1b1e973d",
+    "Controllers/tribu_mpk_mini_plus.lua": "2c0a4243d6c708cfde4e4bb12be20b85191e28754af81ae3594dc54f4abb04fb",
+    "LICENSE": "bcbdf25e37fcc621a11b473a898b33a0e4be48e374bd3ad3553798b663c6cb60",
+    "README.md": "1b38e3abed8509fc5ca647915778ceb4ef718377f92308c57ca0024ebfd1f8a6",
+    "RELEASE-NOTES.md": "676cd9696874f1cc6b7c45997ff59bd2070a79b5492fcaab274fb6e5db57fc33",
+    "Themes/TRIBU Dark Amethyst.json": "f5ede414feb4cfe94c1b34aadaaa19db8b043c40ca1e419af0153849bdd6c1b3",
+    "TRIBU SKANK.dsp": "3d23a41af8b5dfcc0d50571a2a1f6d7dd79bfd2f15e2d24b2195efb72b7cbe55"
+  }
+}
